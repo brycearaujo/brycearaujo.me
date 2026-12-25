@@ -1,0 +1,1 @@
+const r=matchMedia("(prefers-reduced-motion: reduce)").matches,a=(t,e)=>{t.textContent!==e&&(t.textContent=e,r||t.animate([{opacity:0,filter:"blur(4px)",transform:"translateY(5px)"},{opacity:1,filter:"blur(0)",transform:"none"}],{duration:240,easing:"cubic-bezier(.23,1,.32,1)"}))};export{a as s};
