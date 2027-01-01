@@ -1,0 +1,114 @@
+{
+ "deep-creek": {
+  "km": 16,
+  "low": 1983,
+  "high": 3123,
+  "water": 2462,
+  "step": 50,
+  "rise": 0.1,
+  "back": 0,
+  "turn": -34,
+  "pin": [
+   0.5322,
+   0.4374
+  ]
+ },
+ "utah": {
+  "km": 18.5,
+  "low": 5612,
+  "high": 10732,
+  "water": 6186,
+  "step": 200,
+  "rise": 0.18,
+  "back": 165,
+  "turn": -24,
+  "pin": [
+   0.5863,
+   0.6633
+  ]
+ },
+ "spain": {
+  "km": 22,
+  "low": 0,
+  "high": 4694,
+  "water": 0,
+  "step": 200,
+  "rise": 0.2,
+  "back": 120,
+  "turn": -36,
+  "pin": [
+   0.7897,
+   0.7862
+  ]
+ },
+ "killington": {
+  "km": 16,
+  "low": 674,
+  "high": 4231,
+  "water": null,
+  "step": 100,
+  "rise": 0.2,
+  "back": 50,
+  "turn": -26,
+  "pin": [
+   0.5137,
+   0.5648
+  ]
+ },
+ "ocean-city": {
+  "km": 13,
+  "low": 0,
+  "high": 40,
+  "water": 0,
+  "step": 5,
+  "rise": 0.025,
+  "back": -54,
+  "turn": -24,
+  "pin": [
+   0.4038,
+   0.7027
+  ]
+ },
+ "hawaii": {
+  "km": 17,
+  "low": 0,
+  "high": 3146,
+  "water": 0,
+  "step": 100,
+  "rise": 0.19,
+  "back": 185,
+  "turn": -24,
+  "pin": [
+   0.5441,
+   0.5139
+  ]
+ },
+ "north-carolina": {
+  "km": 26,
+  "low": 544,
+  "high": 1220,
+  "water": 757,
+  "step": 50,
+  "rise": 0.05,
+  "back": 0,
+  "turn": -34,
+  "pin": [
+   0.7684,
+   0.8864
+  ]
+ },
+ "colorado": {
+  "km": 17,
+  "low": 9199,
+  "high": 13940,
+  "water": null,
+  "step": 200,
+  "rise": 0.22,
+  "back": -5,
+  "turn": -26,
+  "pin": [
+   0.4105,
+   0.479
+  ]
+ }
+}
