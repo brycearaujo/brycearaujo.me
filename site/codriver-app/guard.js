@@ -113,7 +113,6 @@
     get failed() { return broken || !!document.querySelector('.rescue'); },
     get view() { return find('view', 'stops')?.get().view; },
     /** Which song is on, and whether it plays: the page outside makes the sound. */
-    get tune() { const s = find('track', 'tint') ?? find('track', 'playing'), { track, playing } = s?.get() ?? {}; return playing && track ? demo.songs.findIndex((x) => x.id === track.id) : null; },
     /** The first screen stands: the trip is planned and the streets of its map are drawn (only those come in layers of a tile). */
     get ready() { const m = demo.map, { clientWidth: w, clientHeight: h } = html; return !!m && !!document.querySelector('.go') && m.isStyleLoaded() && m.areTilesLoaded() && m.queryRenderedFeatures([[w / 2 - 90, h / 2 - 90], [w / 2 + 90, h / 2 + 90]]).some((f) => f.sourceLayer); },
     /** What lies behind the app's controls right now: the map's own picture, or a color. The phone shows it while it turns. */
