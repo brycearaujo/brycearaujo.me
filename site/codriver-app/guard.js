@@ -112,12 +112,14 @@
     sharp(n) { const was = devicePixelRatio; sharp(n); if (demo.map && Math.abs(devicePixelRatio - was) > 0.12) { demo.map.setPixelRatio(devicePixelRatio); demo.map.redraw(); } },
     get failed() { return broken || !!document.querySelector('.rescue'); },
     get view() { return find('view', 'stops')?.get().view; },
+    /** Which song is on, and whether it plays: the page outside makes the sound. */
+    get tune() { const s = find('track', 'tint') ?? find('track', 'playing'), { track, playing } = s?.get() ?? {}; return playing && track ? demo.songs.findIndex((x) => x.id === track.id) : null; },
     /** The first screen stands: the trip is planned and the streets of its map are drawn (only those come in layers of a tile). */
     get ready() { const m = demo.map, { clientWidth: w, clientHeight: h } = html; return !!m && !!document.querySelector('.go') && m.isStyleLoaded() && m.areTilesLoaded() && m.queryRenderedFeatures([[w / 2 - 90, h / 2 - 90], [w / 2 + 90, h / 2 + 90]]).some((f) => f.sourceLayer); },
     /** What lies behind the app's controls right now: the map's own picture, or a color. The phone shows it while it turns. */
     backdrop(to) {
-      const v = demo.view, c = v === 'maps' && demo.map?.getCanvas(); if (!c) { to.width = 0; return v === 'music' ? find('track', 'tint')?.get().tint || '#222' : demo.night ? '#16263f' : '#d5e5f1'; }
-      demo.map.redraw(); to.width = c.width; to.height = c.height; to.getContext('2d').drawImage(c, 0, 0); return demo.night ? '#39455d' : '#faf8f1';
+      const v = demo.view, c = v === 'maps' && demo.map?.getCanvas(); if (!c) { to.width = 1; to.height = 1; return v === 'music' ? find('track', 'tint')?.get().tint || '#222' : demo.night ? '#16263f' : '#d5e5f1'; }
+      demo.map.redraw(); [to.width, to.height] = c.width > c.height ? [88, 40] : [40, 88]; to.getContext('2d').drawImage(c, 0, 0, to.width, to.height); return demo.night ? '#39455d' : '#faf8f1';
     },
   });
 
